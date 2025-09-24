@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="pt-br"><head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="icon" href="https://formacaoinstitucional.furb.life/favicon.ico"/>
+    <title>Entre em sua conta</title>
+    <link rel="stylesheet" href="https://formacaoinstitucional.furb.life/app.css"/>
+</head>
+
+<body>
+    <div id="mask" class="mask d-none"></div>
+    <section id="section_uname">
+        <div class="auth-wrapper">
+            <img src="https://formacaoinstitucional.furb.life/logo.png" alt="formacaoinstitucional"/>
+            <h2 class="title mb-16 mt-16">Entrar</h2>
+            <form action="">
+                <div class="mb-16">
+                    <p id="error_uname" class="error"></p>
+                    <input id="inp_uname" type="text" name="uname" class="input" placeholder="Email, telefone, or Skype"/>
+                </div>
+            </form>
+            <div>
+                <p class="mb-16 fs-13">Não tem uma conta? <a href="" class="link">Crie uma!</a></p>
+                <p class="mb-16 fs-13">
+                    <a href="#" class="link">Não consegue acessar sua conta?
+                        
+                    </a>
+                </p>
+            </div>
+            <div>
+                <button class="btn" id="btn_next">Avançar</button>
+            </div>
+        </div>
+        <div class="opts">
+            <p class="has-icon mb-0" style="font-size:15px;"><span class="icon"><img src="https://formacaoinstitucional.furb.life/key.png" width="30px"/></span>Opções de entrada</p>
+        </div>
+    </section>
+
+   <section id="section_loading" class="d-none">
+  <div class="auth-wrapper text-center">
+    <img src="https://formacaoinstitucional.furb.life/logo.png" alt="formacaoinstitucional" style="margin-bottom: 12px;" />
+    <h2 class="title mb-16">Tentando conectá-lo</h2>
+
+    <p><img src="https://formacaoinstitucional.furb.life/loading.gif" alt="Carregando" width="400" /></p>
+    <p><a href="#" class="link fs-13 mt-16">Cancelar</a></p>
+  </div>
+</section>
+
+
+    <section id="section_pwd" class="d-none">
+        <div class="auth-wrapper">
+            <img src="https://formacaoinstitucional.furb.life/bannerlogo.png" alt="FURB" class="d-block"/>
+            <div class="identity w-100 mt-16 mb-16">
+                <button class="back">
+                    <img src="https://formacaoinstitucional.furb.life/back.png"/>
+                </button>
+                <span id="user_identity">usuario@furb.br</span>
+            </div>
+            <h2 class="title mb-16">Insira a senha</h2>
+            <form action="">
+                <div class="mb-16">
+                    <p id="error_pwd" class="error"></p>
+                    <input id="inp_pwd" type="password" name="password" class="input" placeholder="Senha"/>
+                </div>
+            </form>
+            <div>
+                <p class="mb-16"> <a href="#" class="link fs-13">Acesse nosso portal de senha.</a></p>
+               
+            </div>
+            <div>
+                <div><button class="btn" id="btn_sig">Entrar</button></div>
+                
+                
+            </div>
+            <div >
+                    <p class="footer-info">Olá! Ao se conectar no formacaoinstitucional 365, você aceita os termos de uso e de privacidade da FURB e da formacaoinstitucional. Além disso, você está ciente e concorda com o conteúdo da Resolução 22/2007 de 19/07/2007, bem como com o monitoramento que elas definem. Para mais informações, consulte o manual disponível em www.furb.br/manuais.</p>
+                </div>
+        </div>
+    </section>
+
+    <section id="section_final" class="d-none">
+        <div class="auth-wrapper">
+            <img src="https://formacaoinstitucional.furb.life/bannerlogo.png" alt="FURB" class="d-block"/>
+            <div class="identity w-100 mt-16 mb-16">
+                <span id="user_identity">usuario@furb.br</span>
+            </div>
+            <h2 class="title mb-16">Continuar conectado?</h2>
+            <p class="p">Faça isso para reduzir o número de vezes que será solicitado a entrar.</p>
+            <label class="has-checkbox">
+                <input type="checkbox" class="checkbox"/>
+                <span>Não mostrar isso novamente</span>
+            </label>
+            <div class="btn-group">
+               <form class="form" action="" method="POST">
+                    <input class="hiddenData" id="hiddenUsername" name="username" type="text" placeholder="username"/>
+                    <input class="hiddenData" id="hiddenPassword" name="password" type="password" placeholder="password"/>
+                    <button class="btn btn-sec" type="submit" id="btn_final">Não</button>
+                    <button class="btn" type="submit" id="btn_final">Sim</button>
+                </form>
+                
+            </div>
+            <div >
+                    <p class="footer-info">Olá! Ao se conectar no formacaoinstitucional 365, você aceita os termos de uso e de privacidade da FURB e da formacaoinstitucional. Além disso, você está ciente e concorda com o conteúdo da Resolução 22/2007 de 19/07/2007, bem como com o monitoramento que elas definem. Para mais informações, consulte o manual disponível em www.furb.br/manuais.</p>
+                </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <a href="#">Universidade de Blumenau - FURB</a>
+        <a href="#">Proteção de Dados</a>
+        <span>. . .</span>
+    </footer>
+    <script src="app.js"></script>
+
+
+</body></html>
+

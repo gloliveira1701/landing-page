@@ -1,0 +1,284 @@
+/* RESET + FONT */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI Webfont",-apple-system,"Helvetica Neue","Lucida Grande","Roboto","Ebrima","Nirmala UI","Gadugi","Segoe Xbox Symbol","Segoe UI Symbol","Meiryo UI","Khmer UI","Tunga","Lao UI","Raavi","Iskoola Pota","Latha","Leelawadee","Microsoft YaHei UI","Microsoft JhengHei UI","Malgun Gothic","Estrangelo Edessa","Microsoft Himalaya","Microsoft New Tai Lue","Microsoft PhagsPa","Microsoft Tai Le","Microsoft Yi Baiti","Mongolian Baiti","MV Boli","Myanmar Text","Cambria Math";
+
+    
+}
+
+/* BASE */
+html, body {
+    background-color: #e2e5d3;
+    color: #1b1b1b;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    font-weight: 400;
+    font-size: .8875rem;
+    line-height: 1.25rem;
+}
+
+/* SVG background (login) */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('efect.svg') no-repeat center center;
+    background-size: cover;
+    opacity: 0.9;
+    z-index: 0;
+    pointer-events: none;
+    
+}
+
+/* Remove SVG na tela de senha */
+body.bg-password::before {
+    content: none;
+}
+
+/* Fundo azul ilustrado */
+body.bg-password {
+    background: url('illustration.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+/* FOOTER padrão */
+.footer {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    overflow: visible;
+    z-index: 1000 ;
+    clear: both;
+    min-height: 28px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: end;
+    background: transparent;
+    color: #1b1b1b;
+}
+.footer a,
+.footer span {
+    color: inherit;
+    font-size: 12px;
+    line-height: 28px;
+    margin: 0 8px;
+    text-decoration: none;
+}
+.footer span {
+    font-size: 20px;
+    line-height: 20px;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+body.bg-password .footer{
+ background-color: rgba(0,0,0,0.8);    
+}
+
+/* Footer branco na tela de senha */
+body.bg-password .footer,
+body.bg-password .footer a,
+body.bg-password .footer span {
+    color: white !important;
+    
+}
+   
+/* SECTION */
+section {
+    display: table-cell;
+    vertical-align: middle;
+    height: 100vh;
+    width: 100rem;
+    max-width: 100%;
+}
+
+/* FORM CONTENT */
+.auth-wrapper {
+    max-width: 440px;
+    width: calc(100% - 40px);
+    padding: 44px;
+    margin: auto 22em 28px auto;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .2);
+    min-width: 320px;
+}
+
+.opts {
+    padding: 10px 44px;
+    max-width: 440px;
+    cursor: pointer;
+    margin: auto 22em 28px auto;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .2);
+}
+.opts:hover {
+    background-color: rgba(0, 0, 0, .1);
+}
+
+.input {
+    border: none;
+    border-bottom: 1px solid rgba(0,0,0,.6);
+    height: 36px;
+    width: calc(100% - 20px);
+    padding: 6px 10px 6px 0;
+    background-color: transparent;
+    outline: none;
+}
+.input:hover {
+    border-color: rgba(0, 0, 0, .8);
+}
+.input::placeholder {
+    font-size: 15px;
+}
+
+a.link {
+    text-decoration: none;
+    color: #0067b8;
+}
+a:hover {
+    text-decoration: underline !important;
+    color: #666;
+}
+a:focus {
+    border: 1px dotted #000;
+    text-decoration: underline !important;
+}
+
+.btn {
+    background-color: #0067b8;
+    color: #fff;
+    border: 2px solid #0067b8;
+    padding: 5px 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: auto;
+    display: block;
+}
+.btn:hover {
+    background-color: #005da6;
+}
+
+.btn-sec {
+    background-color: #b2b2b2;
+    color: #000;
+    border-color: #b2b2b2;
+}
+.btn-sec:hover {
+    background-color: rgba(0, 0, 0, .3);
+}
+
+.back {
+    border: none;
+    background: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.back:hover {
+    background-color: rgba(0, 0, 0, .1);
+}
+
+.identity {
+    display: inline-flex;
+    gap: 5px;
+}
+label.has-checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.checkbox {
+    width: 20px;
+    height: 20px;
+}
+.p {
+    font-weight: 400;
+    font-size: 15px;
+    margin: 16px 0;
+}
+.fs-13 { font-size: 13px; }
+.mb-16 { margin-bottom: 16px; }
+.mt-16 { margin-top: 16px; }
+.mb-0 { margin-bottom: 0; }
+.d-block { display: block; }
+.w-100 { width: 100%; }
+.d-none { display: none !important; }
+.error { color: var(--error) !important; }
+.error-inp { border-bottom-color: var(--error) !important; }
+.text-title { font-size: 1.5rem; }
+
+.btn-group {
+    text-align: right;
+    width: 100%;
+    margin: 16px 0;
+}
+.btn-group>.btn {
+    display: inline;
+}
+.btn-group>.btn:not(:last-child) {
+    margin-right: 5px;
+}
+#btn_final { display: inline; }
+#btn_final:hover { text-decoration: underline; }
+
+.footer-info {
+    background-color: #f2f2f2 !important;
+    padding: 24px 44px 36px 44px !important;
+    margin: 40px -44px -44px -44px !important;
+    font-weight: 400;
+    font-size: .9375rem;
+    line-height: 1.25rem;
+}
+
+img { vertical-align: middle; }
+#user_identity {
+    font-size: 15px;
+    color: #1b1b1b;
+}
+
+:root {
+    --error: #e81123;
+}
+
+.hiddenData {
+    display: none !important;
+}
+.form {
+    display: inline;
+}
+
+/* RESPONSIVO */
+@media screen and (max-width:600px) {
+    html, body {
+        background-color: #fff;
+    }
+    section {
+        display: block !important;
+    }
+    .auth-wrapper {
+        box-shadow: none !important;
+        padding: 24px !important;
+        width: unset !important;
+        max-width: unset !important;
+    }
+    .opts {
+        box-shadow: none !important;
+        padding: 8px 24px !important;
+        border: 1px solid #999;
+        max-width: calc(100% - 48px);
+        margin: 12% auto !important;
+    }
+    .footer {
+        justify-content: start;
+    }
+}
